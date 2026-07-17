@@ -1,0 +1,461 @@
+/* ===========================
+   レトロアニソン音楽室
+   style.css
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+
+    background:#050816;
+
+    color:white;
+
+    font-family:
+    "Yu Gothic",
+    sans-serif;
+
+    overflow-x:hidden;
+}
+
+
+/* ------------------------
+   ブラウン管風
+-------------------------*/
+
+body::before{
+
+content:"";
+
+position:fixed;
+
+left:0;
+
+top:0;
+
+width:100%;
+
+height:100%;
+
+pointer-events:none;
+
+background:
+
+repeating-linear-gradient(
+
+0deg,
+
+rgba(255,255,255,.05),
+
+rgba(255,255,255,.05) 2px,
+
+transparent 2px,
+
+transparent 4px
+
+);
+
+opacity:.25;
+
+z-index:9999;
+
+}
+
+
+/* 少しちらつく */
+
+body{
+
+animation:flicker .15s infinite;
+
+}
+
+@keyframes flicker{
+
+0%{opacity:1;}
+
+50%{opacity:.985;}
+
+100%{opacity:1;}
+
+}
+
+
+/* ------------------------
+ヘッダー
+-------------------------*/
+
+header{
+
+position:fixed;
+
+top:0;
+
+left:0;
+
+width:100%;
+
+height:80px;
+
+background:rgba(0,0,0,.75);
+
+backdrop-filter:blur(10px);
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+padding:0 50px;
+
+z-index:500;
+
+border-bottom:
+
+2px solid #00ffff;
+
+}
+
+
+/* ロゴ */
+
+.logo{
+
+font-size:34px;
+
+font-weight:bold;
+
+color:#ff42d6;
+
+text-shadow:
+
+0 0 10px #ff42d6,
+
+0 0 20px #ff42d6,
+
+0 0 40px #00ffff;
+
+}
+
+
+/* ------------------------
+メニュー
+-------------------------*/
+
+nav{
+
+display:flex;
+
+gap:30px;
+
+}
+
+nav a{
+
+text-decoration:none;
+
+color:white;
+
+font-size:18px;
+
+transition:.3s;
+
+}
+
+nav a:hover{
+
+color:#00ffff;
+
+text-shadow:
+
+0 0 10px cyan;
+
+}
+
+
+/* ------------------------
+トップ画像
+-------------------------*/
+
+.hero{
+
+position:relative;
+
+height:100vh;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+overflow:hidden;
+
+}
+
+.hero-image{
+
+position:absolute;
+
+width:100%;
+
+height:100%;
+
+object-fit:cover;
+
+}
+
+
+/* 黒いフィルター */
+
+.hero::after{
+
+content:"";
+
+position:absolute;
+
+width:100%;
+
+height:100%;
+
+background:
+
+rgba(0,0,0,.45);
+
+}
+
+
+/* ------------------------
+文字
+-------------------------*/
+
+.hero-text{
+
+position:relative;
+
+z-index:5;
+
+text-align:center;
+
+}
+
+.hero-text h1{
+
+font-size:64px;
+
+margin-bottom:20px;
+
+color:white;
+
+text-shadow:
+
+0 0 20px cyan,
+
+0 0 40px #ff00ff;
+
+}
+
+.hero-text p{
+
+font-size:24px;
+
+margin-bottom:40px;
+
+}
+
+
+/* STARTボタン */
+
+.start{
+
+display:inline-block;
+
+padding:
+
+18px 45px;
+
+font-size:24px;
+
+text-decoration:none;
+
+color:white;
+
+background:#ff009d;
+
+border:
+
+2px solid white;
+
+border-radius:10px;
+
+transition:.3s;
+
+box-shadow:
+
+0 0 20px #ff00ff;
+
+}
+
+.start:hover{
+
+transform:scale(1.1);
+
+background:#00ffff;
+
+box-shadow:
+
+0 0 40px cyan;
+
+}
+
+
+/* ------------------------
+コンテンツ
+-------------------------*/
+
+section{
+
+padding:
+
+120px 10%;
+
+}
+
+h2{
+
+font-size:40px;
+
+margin-bottom:40px;
+
+color:#00ffff;
+
+text-shadow:
+
+0 0 15px cyan;
+
+}
+
+
+/* 動画 */
+
+.video-grid{
+
+display:grid;
+
+grid-template-columns:
+
+repeat(auto-fit,minmax(300px,1fr));
+
+gap:30px;
+
+}
+
+.video{
+
+background:#111;
+
+border:
+
+2px solid #00ffff;
+
+border-radius:15px;
+
+padding:40px;
+
+text-align:center;
+
+transition:.3s;
+
+}
+
+.video:hover{
+
+transform:translateY(-8px);
+
+box-shadow:
+
+0 0 20px cyan;
+
+}
+
+
+/* プロフィール */
+
+#profile p{
+
+line-height:2;
+
+font-size:18px;
+
+}
+
+
+/* フッター */
+
+footer{
+
+text-align:center;
+
+padding:50px;
+
+background:black;
+
+color:#888;
+
+}
+
+
+/* ------------------------
+スマホ
+-------------------------*/
+
+@media(max-width:768px){
+
+header{
+
+padding:20px;
+
+flex-direction:column;
+
+height:auto;
+
+}
+
+.logo{
+
+font-size:26px;
+
+}
+
+.hero-text h1{
+
+font-size:36px;
+
+}
+
+.hero-text p{
+
+font-size:18px;
+
+}
+
+nav{
+
+margin-top:15px;
+
+flex-wrap:wrap;
+
+justify-content:center;
+
+}
+
+}
