@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>リクエスト｜レトロアニソン音楽室</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<style>
+
+.request-box{
+    max-width:700px;
+    margin:auto;
+    background:#111;
+    border:2px solid #00ffff;
+    border-radius:15px;
+    padding:30px;
+    box-shadow:0 0 20px cyan;
+}
+
+.request-box label{
+    display:block;
+    margin-top:20px;
+    margin-bottom:8px;
+    color:#00ffff;
+    font-size:18px;
+}
+
+.request-box input,
+.request-box textarea{
+
+    width:100%;
+    padding:15px;
+    background:#000;
+    border:1px solid #00ffff;
+    color:white;
+    border-radius:8px;
+    font-size:16px;
+
+}
+
+.request-box textarea{
+    height:180px;
+    resize:vertical;
+}
+
+.send{
+
+    margin-top:30px;
+
+    width:100%;
+
+    padding:15px;
+
+    font-size:20px;
+
+    background:#ff00aa;
+
+    color:white;
+
+    border:none;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.send:hover{
+
+background:#00ffff;
+
+color:black;
+
+box-shadow:0 0 20px cyan;
+
+}
+
+.note{
+
+margin-top:25px;
+
+text-align:center;
+
+font-size:14px;
+
+color:#aaa;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+
+レトロアニソン音楽室
+
+</div>
+
+<nav>
+
+<a href="index.html">HOME</a>
+<a href="videos.html">動画</a>
+<a href="profile.html">プロフィール</a>
+<a href="request.html">リクエスト</a>
+
+</nav>
+
+</header>
+
+<section style="padding-top:120px;">
+
+<h1 style="text-align:center;margin-bottom:40px;">
+
+🎵 リクエスト受付
+
+</h1>
+
+<div class="request-box">
+
+<form>
+
+<label>
+
+お名前（ニックネーム）
+
+</label>
+
+<input type="text">
+
+<label>
+
+歌ってほしい曲
+
+</label>
+
+<input type="text">
+
+<label>
+
+メッセージ
+
+</label>
+
+<textarea></textarea>
+
+<button class="send">
+
+送信
+
+</button>
+
+</form>
+
+<p class="note">
+
+※ 現在このフォームはデザインサンプルです。<br>
+公開時はGoogleフォームやFormspreeなどに接続すると実際に送信できるようになります。
+
+</p>
+
+</div>
+
+</section>
+
+<footer>
+
+© レトロアニソン音楽室
+
+</footer>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
